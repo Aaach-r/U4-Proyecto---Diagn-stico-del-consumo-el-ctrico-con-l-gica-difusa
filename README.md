@@ -6,46 +6,6 @@ Aplicación local que pronostica el consumo eléctrico agregado de electrodomés
 
 ---
 
-## Enlaces oficiales a datos, modelo y fuentes
-
-| Recurso | Descripción | Enlace |
-|---|---|---|
-| **Chronos-Bolt Tiny** | Modelo preentrenado de pronóstico probabilístico (`P10`, `P50`, `P90`) | https://huggingface.co/amazon/chronos-bolt-tiny |
-| **Smart Home Appliance Energy Prediction** | Histórico de lecturas observadas (`date` y `Appliances`, partición `train`) | https://huggingface.co/datasets/hoangbang/smart-home-energy-prediction |
-| **Ficha original UCI** | Documentación del conjunto *Appliances Energy Prediction* (Wh cada 10 min) | https://archive.ics.uci.edu/dataset/374/appliances-energy-prediction |
-| **Somos más que ahorro (CFE, 2024)** | Guía de consumo responsable (aparatos electrónicos, aire acondicionado e iluminación) | https://app.cfe.mx/Libros/LIBRO_Somos_mas_que_ahorro.pdf |
-| **¡Y se hizo la luz! (CFE, 2023)** | Hábitos de ahorro y uso cotidiano de aparatos (páginas impresas 110 y 111) | https://app.cfe.mx/Libros/LIBRO_se_hizo_la_luz.pdf |
-
----
-
-## Estructura del repositorio
-
-```text
-├── app.py                                   # Aplicación interactiva en Streamlit
-├── iniciar_app.bat                          # Acceso directo en Windows para abrir la aplicación
-├── requirements.txt                         # Dependencias de Python
-├── README.md                                # Documentación e instrucciones de ejecución
-├── data/
-│   └── appliances_train.csv                 # Partición train descargada (date, Appliances)
-├── scripts/
-│   ├── descargar_recursos.py                # Descarga dataset HF y modelo Chronos-Bolt Tiny localmente
-│   └── ejecutar_pruebas.py                  # Ejecuta H1–H3, C1–C5, C6 (traslape) y genera gráficas/logs
-├── src/
-│   ├── config.py                            # Constantes, enlaces y definición de cortes históricos
-│   ├── data_loader.py                       # Ordenamiento cronológico, continuidad de 144 lecturas y mediana 14d
-│   ├── forecaster.py                        # Envoltorio local de Chronos-Bolt Tiny (P10, P50, P90)
-│   ├── fuzzy_sugeno.py                      # Funciones de pertenencia, 9 reglas Sugeno orden cero y traza
-│   ├── cfe_rules.py                         # 6 reglas CFE (activación gradual, desconocidos y ordenamiento)
-│   ├── diagnostic.py                        # Pipeline integral y escenarios controlados C1–C6
-│   └── plotting.py                          # Gráficas de pertenencia, superficie Sugeno y cortes históricos
-├── tests/
-│   └── test_sistema.py                      # Pruebas unitarias y verificación matemática (pytest)
-└── evidencias/
-    ├── graficas/                            # Gráficas generadas de diseño y pruebas
-    ├── capturas/                            # Capturas de la aplicación en ejecución
-    ├── registros_ejecucion.txt              # Registro textual completo de las pruebas
-    └── resultados_pruebas.json              # Resultados estructurados en JSON
-```
 
 ---
 
