@@ -1,0 +1,24 @@
+# Entornos virtuales y caches de Python
+.venv/
+.venv_roto/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Configuración local del editor y archivos del sistema
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Cache local de Hugging Face (se descarga con scripts/descargar_recursos.py)
+.hf_cache/
+
+# Documentos personales, instrucciones y generadores locales de reporte
+Guia_Estudio_Proyecto.pdf
+Proyecto_A_Diagnostico_Consumo_Electrico.pdf
+reporte/
+scripts/capturar_app.py
+scripts/generar_reporte.py
+scripts/generar_reporte_word.py

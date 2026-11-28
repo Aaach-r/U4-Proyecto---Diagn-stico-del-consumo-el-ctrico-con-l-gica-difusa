@@ -1,0 +1,831 @@
+{
+  "generado_en": "2026-11-26 20:53:26",
+  "dataset_filas": 15882,
+  "dataset_rango": [
+    "2016-01-11 17:00:00",
+    "2016-04-30 23:50:00"
+  ],
+  "historicos": [
+    {
+      "caso_id": "H1",
+      "titulo": "H1 · Mañana",
+      "modo": "historico",
+      "p10": 25.4833,
+      "p50": 37.6465,
+      "p90": 52.7237,
+      "referencia": 50.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": 70.0,
+      "ultima_lectura": 30.0,
+      "error_absoluto_chronos": 32.3535,
+      "error_absoluto_ultima_lectura": 40.0,
+      "ventana": {
+        "corte_solicitado": "15/02/2016 06:50",
+        "corte_utilizado": "15/02/2016 06:50",
+        "objetivo": "15/02/2016 07:00",
+        "corte_ajustado": false,
+        "motivo_ajuste": null,
+        "historial_suficiente": true,
+        "dias_referencia_encontrados": 14,
+        "referencia_valores_14d": [
+          40.0,
+          50.0,
+          60.0,
+          30.0,
+          50.0,
+          50.0,
+          50.0,
+          40.0,
+          50.0,
+          60.0,
+          30.0,
+          50.0,
+          50.0,
+          50.0
+        ]
+      },
+      "sugeno": {
+        "exceso_pct": 0.0,
+        "amplitud_pct": 54.4807,
+        "grados_exceso": {
+          "bajo": 1.0,
+          "medio": 0.0,
+          "alto": 0.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0208,
+          "media": 0.9792,
+          "amplia": 0.0
+        },
+        "reglas_activadas": [
+          {
+            "id": "R1",
+            "exceso": "bajo",
+            "amplitud": "estrecha",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 0.0208,
+            "w": 0.0208,
+            "z": 10.0,
+            "wz": 0.2077
+          },
+          {
+            "id": "R2",
+            "exceso": "bajo",
+            "amplitud": "media",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 0.9792,
+            "w": 0.9792,
+            "z": 20.0,
+            "wz": 19.5846
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 19.7923,
+        "prioridad": 19.7923,
+        "nivel": "Baja",
+        "interpretacion": "Consumo esperado dentro del comportamiento habitual; basta con seguimiento rutinario."
+      },
+      "resumen_texto": "=== Diagnóstico: H1 · Mañana (H1) ===\nCorte evaluado: 15/02/2016 06:50 -> Intervalo pronosticado: 15/02/2016 07:00.\nPronóstico agregado (próximos 10 min): central P50 = 37.65 Wh (banda predictiva P10–P90: 25.48 – 52.72 Wh).\nComparación con consumo habitual: referencia = 50.00 Wh (diferencia P50 − referencia = -12.35 Wh).\nEntradas difusas: Exceso = 0.00%, Amplitud relativa = 54.48%.\nPrioridad de verificación (Sugeno): 19.79/100 -> Nivel BAJA.\nInterpretación: Consumo esperado dentro del comportamiento habitual; basta con seguimiento rutinario.\nReglas Sugeno activadas: R1 (w=0.0208, z=10), R2 (w=0.9792, z=20).\nEvaluación posterior frente a lectura real (70.00 Wh): |P50 − real| = 32.35 Wh | Última lectura (30.00 Wh): |última − real| = 40.00 Wh."
+    },
+    {
+      "caso_id": "H2",
+      "titulo": "H2 · Mediodía",
+      "modo": "historico",
+      "p10": 40.6307,
+      "p50": 53.5856,
+      "p90": 106.186,
+      "referencia": 70.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": 50.0,
+      "ultima_lectura": 50.0,
+      "error_absoluto_chronos": 3.5856,
+      "error_absoluto_ultima_lectura": 0.0,
+      "ventana": {
+        "corte_solicitado": "15/03/2016 13:50",
+        "corte_utilizado": "15/03/2016 13:50",
+        "objetivo": "15/03/2016 14:00",
+        "corte_ajustado": false,
+        "motivo_ajuste": null,
+        "historial_suficiente": true,
+        "dias_referencia_encontrados": 14,
+        "referencia_valores_14d": [
+          80.0,
+          70.0,
+          70.0,
+          60.0,
+          360.0,
+          80.0,
+          270.0,
+          60.0,
+          70.0,
+          60.0,
+          50.0,
+          110.0,
+          40.0,
+          180.0
+        ]
+      },
+      "sugeno": {
+        "exceso_pct": 0.0,
+        "amplitud_pct": 93.6504,
+        "grados_exceso": {
+          "bajo": 1.0,
+          "medio": 0.0,
+          "alto": 0.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 0.254,
+          "amplia": 0.746
+        },
+        "reglas_activadas": [
+          {
+            "id": "R2",
+            "exceso": "bajo",
+            "amplitud": "media",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 0.254,
+            "w": 0.254,
+            "z": 20.0,
+            "wz": 5.0797
+          },
+          {
+            "id": "R3",
+            "exceso": "bajo",
+            "amplitud": "amplia",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 0.746,
+            "w": 0.746,
+            "z": 35.0,
+            "wz": 26.1106
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 31.1903,
+        "prioridad": 31.1903,
+        "nivel": "Baja",
+        "interpretacion": "Consumo esperado dentro del comportamiento habitual; basta con seguimiento rutinario."
+      },
+      "resumen_texto": "=== Diagnóstico: H2 · Mediodía (H2) ===\nCorte evaluado: 15/03/2016 13:50 -> Intervalo pronosticado: 15/03/2016 14:00.\nPronóstico agregado (próximos 10 min): central P50 = 53.59 Wh (banda predictiva P10–P90: 40.63 – 106.19 Wh).\nComparación con consumo habitual: referencia = 70.00 Wh (diferencia P50 − referencia = -16.41 Wh).\nEntradas difusas: Exceso = 0.00%, Amplitud relativa = 93.65%.\nPrioridad de verificación (Sugeno): 31.19/100 -> Nivel BAJA.\nInterpretación: Consumo esperado dentro del comportamiento habitual; basta con seguimiento rutinario.\nReglas Sugeno activadas: R2 (w=0.2540, z=20), R3 (w=0.7460, z=35).\nEvaluación posterior frente a lectura real (50.00 Wh): |P50 − real| = 3.59 Wh | Última lectura (50.00 Wh): |última − real| = 0.00 Wh."
+    },
+    {
+      "caso_id": "H3",
+      "titulo": "H3 · Tarde",
+      "modo": "historico",
+      "p10": 59.669,
+      "p50": 111.31,
+      "p90": 258.9931,
+      "referencia": 125.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": 100.0,
+      "ultima_lectura": 100.0,
+      "error_absoluto_chronos": 11.31,
+      "error_absoluto_ultima_lectura": 0.0,
+      "ventana": {
+        "corte_solicitado": "15/04/2016 18:40",
+        "corte_utilizado": "15/04/2016 18:40",
+        "objetivo": "15/04/2016 18:50",
+        "corte_ajustado": false,
+        "motivo_ajuste": null,
+        "historial_suficiente": true,
+        "dias_referencia_encontrados": 14,
+        "referencia_valores_14d": [
+          50.0,
+          50.0,
+          130.0,
+          120.0,
+          410.0,
+          100.0,
+          90.0,
+          190.0,
+          340.0,
+          120.0,
+          90.0,
+          300.0,
+          320.0,
+          130.0
+        ]
+      },
+      "sugeno": {
+        "exceso_pct": 0.0,
+        "amplitud_pct": 159.4593,
+        "grados_exceso": {
+          "bajo": 1.0,
+          "medio": 0.0,
+          "alto": 0.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 0.0,
+          "amplia": 1.0
+        },
+        "reglas_activadas": [
+          {
+            "id": "R3",
+            "exceso": "bajo",
+            "amplitud": "amplia",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 1.0,
+            "w": 1.0,
+            "z": 35.0,
+            "wz": 35.0
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 35.0,
+        "prioridad": 35.0,
+        "nivel": "Media",
+        "interpretacion": "Incremento moderado o incertidumbre relevante; conviene verificar aparatos activos y hábitos de uso."
+      },
+      "resumen_texto": "=== Diagnóstico: H3 · Tarde (H3) ===\nCorte evaluado: 15/04/2016 18:40 -> Intervalo pronosticado: 15/04/2016 18:50.\nPronóstico agregado (próximos 10 min): central P50 = 111.31 Wh (banda predictiva P10–P90: 59.67 – 258.99 Wh).\nComparación con consumo habitual: referencia = 125.00 Wh (diferencia P50 − referencia = -13.69 Wh).\nEntradas difusas: Exceso = 0.00%, Amplitud relativa = 159.46%.\nPrioridad de verificación (Sugeno): 35.00/100 -> Nivel MEDIA.\nInterpretación: Incremento moderado o incertidumbre relevante; conviene verificar aparatos activos y hábitos de uso.\nReglas Sugeno activadas: R3 (w=1.0000, z=35).\nEvaluación posterior frente a lectura real (100.00 Wh): |P50 − real| = 11.31 Wh | Última lectura (100.00 Wh): |última − real| = 0.00 Wh."
+    }
+  ],
+  "controlados": [
+    {
+      "caso_id": "C1",
+      "titulo": "C1 · Consumo habitual",
+      "modo": "controlado",
+      "p10": 56.0,
+      "p50": 80.0,
+      "p90": 104.0,
+      "referencia": 80.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "sugeno": {
+        "exceso_pct": 0.0,
+        "amplitud_pct": 60.0,
+        "grados_exceso": {
+          "bajo": 1.0,
+          "medio": 0.0,
+          "alto": 0.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 1.0,
+          "amplia": 0.0
+        },
+        "reglas_activadas": [
+          {
+            "id": "R2",
+            "exceso": "bajo",
+            "amplitud": "media",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 1.0,
+            "w": 1.0,
+            "z": 20.0,
+            "wz": 20.0
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 20.0,
+        "prioridad": 20.0,
+        "nivel": "Baja",
+        "interpretacion": "Consumo esperado dentro del comportamiento habitual; basta con seguimiento rutinario."
+      },
+      "recomendaciones": {
+        "aplicables": [],
+        "pendientes_confirmacion": [],
+        "no_aplicables": [
+          "CFE-AC-01",
+          "CFE-AC-02",
+          "CFE-AC-03",
+          "CFE-ELE-01",
+          "CFE-ILU-01",
+          "CFE-REF-01"
+        ]
+      },
+      "resumen_texto": "=== Diagnóstico: C1 · Consumo habitual (C1) ===\nPronóstico agregado (próximos 10 min): central P50 = 80.00 Wh (banda predictiva P10–P90: 56.00 – 104.00 Wh).\nComparación con consumo habitual: referencia = 80.00 Wh (diferencia P50 − referencia = +0.00 Wh).\nEntradas difusas: Exceso = 0.00%, Amplitud relativa = 60.00%.\nPrioridad de verificación (Sugeno): 20.00/100 -> Nivel BAJA.\nInterpretación: Consumo esperado dentro del comportamiento habitual; basta con seguimiento rutinario.\nReglas Sugeno activadas: R2 (w=1.0000, z=20).\nAcciones de ahorro CFE aplicables: ninguna activada con los hechos confirmados.\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    },
+    {
+      "caso_id": "C2",
+      "titulo": "C2 · Exceso",
+      "modo": "controlado",
+      "p10": 96.0,
+      "p50": 120.0,
+      "p90": 144.0,
+      "referencia": 80.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "sugeno": {
+        "exceso_pct": 50.0,
+        "amplitud_pct": 60.0,
+        "grados_exceso": {
+          "bajo": 0.0,
+          "medio": 1.0,
+          "alto": 0.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 1.0,
+          "amplia": 0.0
+        },
+        "reglas_activadas": [
+          {
+            "id": "R5",
+            "exceso": "medio",
+            "amplitud": "media",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 1.0,
+            "w": 1.0,
+            "z": 55.0,
+            "wz": 55.0
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 55.0,
+        "prioridad": 55.0,
+        "nivel": "Media",
+        "interpretacion": "Incremento moderado o incertidumbre relevante; conviene verificar aparatos activos y hábitos de uso."
+      },
+      "recomendaciones": {
+        "aplicables": [
+          {
+            "id": "CFE-AC-01",
+            "equipo_habito": "Aire acondicionado (ajuste de temperatura)",
+            "grado_activacion": 1.0,
+            "detalle": "Aire acondicionado encendido a 19.0 °C (por debajo de 24 °C; activación gradual μ = 1.00).",
+            "accion": "Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor.",
+            "fuente": "Somos más que ahorro. Guía de consumo responsable (CFE, 2024) — Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)"
+          }
+        ],
+        "pendientes_confirmacion": [],
+        "no_aplicables": [
+          "CFE-AC-02",
+          "CFE-AC-03",
+          "CFE-ELE-01",
+          "CFE-ILU-01",
+          "CFE-REF-01"
+        ]
+      },
+      "resumen_texto": "=== Diagnóstico: C2 · Exceso (C2) ===\nPronóstico agregado (próximos 10 min): central P50 = 120.00 Wh (banda predictiva P10–P90: 96.00 – 144.00 Wh).\nComparación con consumo habitual: referencia = 80.00 Wh (diferencia P50 − referencia = +40.00 Wh).\nEntradas difusas: Exceso = 50.00%, Amplitud relativa = 60.00%.\nPrioridad de verificación (Sugeno): 55.00/100 -> Nivel MEDIA.\nInterpretación: Incremento moderado o incertidumbre relevante; conviene verificar aparatos activos y hábitos de uso.\nReglas Sugeno activadas: R5 (w=1.0000, z=55).\nAcciones de ahorro sugeridas (respaldadas por la CFE):\n  - [CFE-AC-01 | μ=1.00] Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor. (Motivo: Aire acondicionado encendido a 19.0 °C (por debajo de 24 °C; activación gradual μ = 1.00). | Fuente: Somos más que ahorro. Guía de consumo responsable (CFE, 2024), Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)).\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    },
+    {
+      "caso_id": "C3",
+      "titulo": "C3 · Exceso y banda amplia",
+      "modo": "controlado",
+      "p10": 96.0,
+      "p50": 144.0,
+      "p90": 176.0,
+      "referencia": 80.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "sugeno": {
+        "exceso_pct": 80.0,
+        "amplitud_pct": 100.0,
+        "grados_exceso": {
+          "bajo": 0.0,
+          "medio": 0.0,
+          "alto": 1.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 0.0,
+          "amplia": 1.0
+        },
+        "reglas_activadas": [
+          {
+            "id": "R9",
+            "exceso": "alto",
+            "amplitud": "amplia",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 1.0,
+            "w": 1.0,
+            "z": 95.0,
+            "wz": 95.0
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 95.0,
+        "prioridad": 95.0,
+        "nivel": "Alta",
+        "interpretacion": "Exceso elevado y/o alta volatilidad predictiva; revisar de inmediato los equipos en uso y aplicar medidas de ahorro."
+      },
+      "recomendaciones": {
+        "aplicables": [
+          {
+            "id": "CFE-ILU-01",
+            "equipo_habito": "Iluminación interior (espacios vacíos y luz natural)",
+            "grado_activacion": 1.0,
+            "detalle": "Luces encendidas cuando la habitación está vacía y existe luz natural suficiente (μ = 1.00).",
+            "accion": "Apagar las luces en habitaciones vacías y abrir cortinas para aprovechar al máximo la luz natural cuando sea suficiente.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Iluminar y ahorrar es posible', p. impresa 62 (PDF p. 64); ¡Y se hizo la luz!, Cap. 18 'Tips para ahorrar energía de forma cotidiana', p. impresa 110 (PDF p. 61)"
+          },
+          {
+            "id": "CFE-AC-02",
+            "equipo_habito": "Aire acondicionado (ocupación y aislamiento de la habitación)",
+            "grado_activacion": 0.85,
+            "detalle": "Aire acondicionado encendido mientras puertas o ventanas no están cerradas/aisladas (μ = 0.85).",
+            "accion": "Apagar el aire acondicionado al salir del espacio y mantener puertas y ventanas completamente cerradas para aislar la habitación mientras esté encendido.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Consideraciones para aires acondicionados', p. impresa 61 (PDF p. 63); ¡Y se hizo la luz!, Cap. 18 'Aire acondicionado y calefacción', p. impresa 111 (PDF p. 61)"
+          },
+          {
+            "id": "CFE-AC-01",
+            "equipo_habito": "Aire acondicionado (ajuste de temperatura)",
+            "grado_activacion": 0.75,
+            "detalle": "Aire acondicionado encendido a 21.0 °C (por debajo de 24 °C; activación gradual μ = 0.75).",
+            "accion": "Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor.",
+            "fuente": "Somos más que ahorro. Guía de consumo responsable (CFE, 2024) — Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)"
+          },
+          {
+            "id": "CFE-ELE-01",
+            "equipo_habito": "Aparatos electrónicos y cargadores sin uso (consumo fantasma)",
+            "grado_activacion": 0.75,
+            "detalle": "Se reportan 3 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.75).",
+            "accion": "Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)"
+          },
+          {
+            "id": "CFE-AC-03",
+            "equipo_habito": "Aire acondicionado (limpieza periódica del filtro)",
+            "grado_activacion": 0.6,
+            "detalle": "Han pasado 24 días sin limpiar el filtro del aire acondicionado (excede los 15 días recomendados; activación gradual μ = 0.60).",
+            "accion": "Retirar polvo y moho y limpiar el filtro del aire acondicionado cada 15 días para evitar que el compresor trabaje sobrecargado y consuma más energía.",
+            "fuente": "Somos más que ahorro. Guía de consumo responsable (CFE, 2024) — Sección 'Consideraciones para aires acondicionados', p. impresa 61 (PDF p. 63)"
+          }
+        ],
+        "pendientes_confirmacion": [],
+        "no_aplicables": [
+          "CFE-REF-01"
+        ]
+      },
+      "resumen_texto": "=== Diagnóstico: C3 · Exceso y banda amplia (C3) ===\nPronóstico agregado (próximos 10 min): central P50 = 144.00 Wh (banda predictiva P10–P90: 96.00 – 176.00 Wh).\nComparación con consumo habitual: referencia = 80.00 Wh (diferencia P50 − referencia = +64.00 Wh).\nEntradas difusas: Exceso = 80.00%, Amplitud relativa = 100.00%.\nPrioridad de verificación (Sugeno): 95.00/100 -> Nivel ALTA.\nInterpretación: Exceso elevado y/o alta volatilidad predictiva; revisar de inmediato los equipos en uso y aplicar medidas de ahorro.\nReglas Sugeno activadas: R9 (w=1.0000, z=95).\nAcciones de ahorro sugeridas (respaldadas por la CFE):\n  - [CFE-ILU-01 | μ=1.00] Apagar las luces en habitaciones vacías y abrir cortinas para aprovechar al máximo la luz natural cuando sea suficiente. (Motivo: Luces encendidas cuando la habitación está vacía y existe luz natural suficiente (μ = 1.00). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Iluminar y ahorrar es posible', p. impresa 62 (PDF p. 64); ¡Y se hizo la luz!, Cap. 18 'Tips para ahorrar energía de forma cotidiana', p. impresa 110 (PDF p. 61)).\n  - [CFE-AC-02 | μ=0.85] Apagar el aire acondicionado al salir del espacio y mantener puertas y ventanas completamente cerradas para aislar la habitación mientras esté encendido. (Motivo: Aire acondicionado encendido mientras puertas o ventanas no están cerradas/aisladas (μ = 0.85). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Consideraciones para aires acondicionados', p. impresa 61 (PDF p. 63); ¡Y se hizo la luz!, Cap. 18 'Aire acondicionado y calefacción', p. impresa 111 (PDF p. 61)).\n  - [CFE-AC-01 | μ=0.75] Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor. (Motivo: Aire acondicionado encendido a 21.0 °C (por debajo de 24 °C; activación gradual μ = 0.75). | Fuente: Somos más que ahorro. Guía de consumo responsable (CFE, 2024), Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)).\n  - [CFE-ELE-01 | μ=0.75] Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'. (Motivo: Se reportan 3 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.75). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)).\n  - [CFE-AC-03 | μ=0.60] Retirar polvo y moho y limpiar el filtro del aire acondicionado cada 15 días para evitar que el compresor trabaje sobrecargado y consuma más energía. (Motivo: Han pasado 24 días sin limpiar el filtro del aire acondicionado (excede los 15 días recomendados; activación gradual μ = 0.60). | Fuente: Somos más que ahorro. Guía de consumo responsable (CFE, 2024), Sección 'Consideraciones para aires acondicionados', p. impresa 61 (PDF p. 63)).\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    },
+    {
+      "caso_id": "C4",
+      "titulo": "C4 · Dato desconocido",
+      "modo": "controlado",
+      "p10": 96.0,
+      "p50": 120.0,
+      "p90": 144.0,
+      "referencia": 80.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "sugeno": {
+        "exceso_pct": 50.0,
+        "amplitud_pct": 60.0,
+        "grados_exceso": {
+          "bajo": 0.0,
+          "medio": 1.0,
+          "alto": 0.0
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 1.0,
+          "amplia": 0.0
+        },
+        "reglas_activadas": [
+          {
+            "id": "R5",
+            "exceso": "medio",
+            "amplitud": "media",
+            "mu_exceso": 1.0,
+            "mu_amplitud": 1.0,
+            "w": 1.0,
+            "z": 55.0,
+            "wz": 55.0
+          }
+        ],
+        "suma_fuerzas": 1.0,
+        "suma_ponderada": 55.0,
+        "prioridad": 55.0,
+        "nivel": "Media",
+        "interpretacion": "Incremento moderado o incertidumbre relevante; conviene verificar aparatos activos y hábitos de uso."
+      },
+      "recomendaciones": {
+        "aplicables": [],
+        "pendientes_confirmacion": [
+          {
+            "id": "CFE-AC-01",
+            "equipo_habito": "Aire acondicionado (ajuste de temperatura)",
+            "datos_faltantes": [
+              "ac_temperatura_c"
+            ],
+            "accion_confirmacion": "Confirmar la temperatura ajustada en el termostato del aire acondicionado (°C) para verificar si está por debajo del rango óptimo de 24–26 °C."
+          }
+        ],
+        "no_aplicables": [
+          "CFE-AC-02",
+          "CFE-AC-03",
+          "CFE-ELE-01",
+          "CFE-ILU-01",
+          "CFE-REF-01"
+        ]
+      },
+      "resumen_texto": "=== Diagnóstico: C4 · Dato desconocido (C4) ===\nPronóstico agregado (próximos 10 min): central P50 = 120.00 Wh (banda predictiva P10–P90: 96.00 – 144.00 Wh).\nComparación con consumo habitual: referencia = 80.00 Wh (diferencia P50 − referencia = +40.00 Wh).\nEntradas difusas: Exceso = 50.00%, Amplitud relativa = 60.00%.\nPrioridad de verificación (Sugeno): 55.00/100 -> Nivel MEDIA.\nInterpretación: Incremento moderado o incertidumbre relevante; conviene verificar aparatos activos y hábitos de uso.\nReglas Sugeno activadas: R5 (w=1.0000, z=55).\nAcciones de ahorro CFE aplicables: ninguna activada con los hechos confirmados.\nConfirmaciones pendientes por datos desconocidos:\n  - [CFE-AC-01] Confirmar la temperatura ajustada en el termostato del aire acondicionado (°C) para verificar si está por debajo del rango óptimo de 24–26 °C.\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    },
+    {
+      "caso_id": "C5",
+      "titulo": "C5 · Sin referencia",
+      "modo": "controlado",
+      "p10": 96.0,
+      "p50": 120.0,
+      "p90": 144.0,
+      "referencia": null,
+      "mensaje_error_prioridad": "Falta el consumo habitual de referencia; no es posible calcular el exceso, la amplitud relativa ni la prioridad de verificación.",
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "recomendaciones": {
+        "aplicables": [
+          {
+            "id": "CFE-ILU-01",
+            "equipo_habito": "Iluminación interior (espacios vacíos y luz natural)",
+            "grado_activacion": 1.0,
+            "detalle": "Luces encendidas cuando la habitación está vacía y existe luz natural suficiente (μ = 1.00).",
+            "accion": "Apagar las luces en habitaciones vacías y abrir cortinas para aprovechar al máximo la luz natural cuando sea suficiente.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Iluminar y ahorrar es posible', p. impresa 62 (PDF p. 64); ¡Y se hizo la luz!, Cap. 18 'Tips para ahorrar energía de forma cotidiana', p. impresa 110 (PDF p. 61)"
+          },
+          {
+            "id": "CFE-ELE-01",
+            "equipo_habito": "Aparatos electrónicos y cargadores sin uso (consumo fantasma)",
+            "grado_activacion": 0.5,
+            "detalle": "Se reportan 2 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.50).",
+            "accion": "Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)"
+          }
+        ],
+        "pendientes_confirmacion": [],
+        "no_aplicables": [
+          "CFE-AC-01",
+          "CFE-AC-02",
+          "CFE-AC-03",
+          "CFE-REF-01"
+        ]
+      },
+      "resumen_texto": "=== Diagnóstico: C5 · Sin referencia (C5) ===\nPronóstico agregado (próximos 10 min): central P50 = 120.00 Wh (banda predictiva P10–P90: 96.00 – 144.00 Wh).\nComparación con consumo habitual: referencia no disponible o igual a cero.\nPrioridad de verificación: SIN CALCULAR. Falta el consumo habitual de referencia; no es posible calcular el exceso, la amplitud relativa ni la prioridad de verificación.\nAcciones de ahorro sugeridas (respaldadas por la CFE):\n  - [CFE-ILU-01 | μ=1.00] Apagar las luces en habitaciones vacías y abrir cortinas para aprovechar al máximo la luz natural cuando sea suficiente. (Motivo: Luces encendidas cuando la habitación está vacía y existe luz natural suficiente (μ = 1.00). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Iluminar y ahorrar es posible', p. impresa 62 (PDF p. 64); ¡Y se hizo la luz!, Cap. 18 'Tips para ahorrar energía de forma cotidiana', p. impresa 110 (PDF p. 61)).\n  - [CFE-ELE-01 | μ=0.50] Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'. (Motivo: Se reportan 2 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.50). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)).\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    },
+    {
+      "caso_id": "C6",
+      "titulo": "C6 · Traslape (comprobación manual)",
+      "modo": "controlado",
+      "p10": 90.0,
+      "p50": 132.0,
+      "p90": 160.0,
+      "referencia": 80.0,
+      "mensaje_error_prioridad": null,
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "sugeno": {
+        "exceso_pct": 65.0,
+        "amplitud_pct": 87.5,
+        "grados_exceso": {
+          "bajo": 0.0,
+          "medio": 0.4,
+          "alto": 0.6
+        },
+        "grados_amplitud": {
+          "estrecha": 0.0,
+          "media": 0.5,
+          "amplia": 0.5
+        },
+        "reglas_activadas": [
+          {
+            "id": "R5",
+            "exceso": "medio",
+            "amplitud": "media",
+            "mu_exceso": 0.4,
+            "mu_amplitud": 0.5,
+            "w": 0.4,
+            "z": 55.0,
+            "wz": 22.0
+          },
+          {
+            "id": "R6",
+            "exceso": "medio",
+            "amplitud": "amplia",
+            "mu_exceso": 0.4,
+            "mu_amplitud": 0.5,
+            "w": 0.4,
+            "z": 70.0,
+            "wz": 28.0
+          },
+          {
+            "id": "R8",
+            "exceso": "alto",
+            "amplitud": "media",
+            "mu_exceso": 0.6,
+            "mu_amplitud": 0.5,
+            "w": 0.5,
+            "z": 90.0,
+            "wz": 45.0
+          },
+          {
+            "id": "R9",
+            "exceso": "alto",
+            "amplitud": "amplia",
+            "mu_exceso": 0.6,
+            "mu_amplitud": 0.5,
+            "w": 0.5,
+            "z": 95.0,
+            "wz": 47.5
+          }
+        ],
+        "suma_fuerzas": 1.8,
+        "suma_ponderada": 142.5,
+        "prioridad": 79.1667,
+        "nivel": "Alta",
+        "interpretacion": "Exceso elevado y/o alta volatilidad predictiva; revisar de inmediato los equipos en uso y aplicar medidas de ahorro."
+      },
+      "recomendaciones": {
+        "aplicables": [
+          {
+            "id": "CFE-AC-01",
+            "equipo_habito": "Aire acondicionado (ajuste de temperatura)",
+            "grado_activacion": 0.5,
+            "detalle": "Aire acondicionado encendido a 22.0 °C (por debajo de 24 °C; activación gradual μ = 0.50).",
+            "accion": "Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor.",
+            "fuente": "Somos más que ahorro. Guía de consumo responsable (CFE, 2024) — Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)"
+          },
+          {
+            "id": "CFE-ELE-01",
+            "equipo_habito": "Aparatos electrónicos y cargadores sin uso (consumo fantasma)",
+            "grado_activacion": 0.5,
+            "detalle": "Se reportan 2 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.50).",
+            "accion": "Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)"
+          }
+        ],
+        "pendientes_confirmacion": [],
+        "no_aplicables": [
+          "CFE-AC-02",
+          "CFE-AC-03",
+          "CFE-ILU-01",
+          "CFE-REF-01"
+        ]
+      },
+      "resumen_texto": "=== Diagnóstico: C6 · Traslape (comprobación manual) (C6) ===\nPronóstico agregado (próximos 10 min): central P50 = 132.00 Wh (banda predictiva P10–P90: 90.00 – 160.00 Wh).\nComparación con consumo habitual: referencia = 80.00 Wh (diferencia P50 − referencia = +52.00 Wh).\nEntradas difusas: Exceso = 65.00%, Amplitud relativa = 87.50%.\nPrioridad de verificación (Sugeno): 79.17/100 -> Nivel ALTA.\nInterpretación: Exceso elevado y/o alta volatilidad predictiva; revisar de inmediato los equipos en uso y aplicar medidas de ahorro.\nReglas Sugeno activadas: R5 (w=0.4000, z=55), R6 (w=0.4000, z=70), R8 (w=0.5000, z=90), R9 (w=0.5000, z=95).\nAcciones de ahorro sugeridas (respaldadas por la CFE):\n  - [CFE-AC-01 | μ=0.50] Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor. (Motivo: Aire acondicionado encendido a 22.0 °C (por debajo de 24 °C; activación gradual μ = 0.50). | Fuente: Somos más que ahorro. Guía de consumo responsable (CFE, 2024), Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)).\n  - [CFE-ELE-01 | μ=0.50] Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'. (Motivo: Se reportan 2 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.50). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)).\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    }
+  ],
+  "bordes": [
+    {
+      "caso_id": "BORDE-HIST",
+      "titulo": "Borde · Historial insuficiente (< 144 lecturas)",
+      "modo": "historico",
+      "p10": null,
+      "p50": null,
+      "p90": null,
+      "referencia": null,
+      "mensaje_error_prioridad": "Historial insuficiente: faltan 125 de las 144 lecturas consecutivas requeridas hasta 11/01/2016 20:00.",
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "ventana": {
+        "corte_solicitado": "11/01/2016 20:00",
+        "corte_utilizado": "11/01/2016 20:00",
+        "objetivo": "11/01/2016 20:10",
+        "corte_ajustado": false,
+        "motivo_ajuste": null,
+        "historial_suficiente": false,
+        "dias_referencia_encontrados": 0,
+        "referencia_valores_14d": []
+      },
+      "recomendaciones": {
+        "aplicables": [
+          {
+            "id": "CFE-ELE-01",
+            "equipo_habito": "Aparatos electrónicos y cargadores sin uso (consumo fantasma)",
+            "grado_activacion": 0.5,
+            "detalle": "Se reportan 2 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.50).",
+            "accion": "Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'.",
+            "fuente": "Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023) — Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)"
+          }
+        ],
+        "pendientes_confirmacion": [
+          {
+            "id": "CFE-AC-01",
+            "equipo_habito": "Aire acondicionado (ajuste de temperatura)",
+            "datos_faltantes": [
+              "ac_encendido",
+              "ac_temperatura_c"
+            ],
+            "accion_confirmacion": "Confirmar si el aire acondicionado está encendido y, en caso afirmativo, reportar la temperatura configurada en °C."
+          },
+          {
+            "id": "CFE-AC-02",
+            "equipo_habito": "Aire acondicionado (ocupación y aislamiento de la habitación)",
+            "datos_faltantes": [
+              "ac_encendido"
+            ],
+            "accion_confirmacion": "Confirmar si el aire acondicionado está encendido, si la habitación está ocupada y si puertas y ventanas están cerradas."
+          },
+          {
+            "id": "CFE-AC-03",
+            "equipo_habito": "Aire acondicionado (limpieza periódica del filtro)",
+            "datos_faltantes": [
+              "ac_encendido",
+              "ac_dias_sin_limpiar_filtro"
+            ],
+            "accion_confirmacion": "Confirmar si el aire acondicionado está encendido y cuántos días han pasado desde la última limpieza del filtro."
+          },
+          {
+            "id": "CFE-ILU-01",
+            "equipo_habito": "Iluminación interior (espacios vacíos y luz natural)",
+            "datos_faltantes": [
+              "luces_encendidas"
+            ],
+            "accion_confirmacion": "Confirmar si hay luces encendidas, si el espacio está ocupado y si existe suficiente luz natural."
+          },
+          {
+            "id": "CFE-REF-01",
+            "equipo_habito": "Refrigerador (ventilación trasera y temperatura de alimentos)",
+            "datos_faltantes": [
+              "refri_distancia_pared_cm",
+              "refri_comida_caliente"
+            ],
+            "accion_confirmacion": "Confirmar la distancia del refrigerador a la pared (cm) y si se guardan alimentos calientes para evaluar el hábito del refrigerador."
+          }
+        ],
+        "no_aplicables": []
+      },
+      "resumen_texto": "=== Diagnóstico: Borde · Historial insuficiente (< 144 lecturas) (BORDE-HIST) ===\n[Historial insuficiente] Historial insuficiente: faltan 125 de las 144 lecturas consecutivas requeridas hasta 11/01/2016 20:00.\nComparación con consumo habitual: referencia no disponible o igual a cero.\nPrioridad de verificación: SIN CALCULAR. Historial insuficiente: faltan 125 de las 144 lecturas consecutivas requeridas hasta 11/01/2016 20:00.\nAcciones de ahorro sugeridas (respaldadas por la CFE):\n  - [CFE-ELE-01 | μ=0.50] Apagar y desconectar los aparatos electrónicos, cargadores de celular y reguladores de voltaje que no estén en uso (o usar un multicontacto sin saturarlo) para eliminar el consumo fantasma o 'vampiro'. (Motivo: Se reportan 2 aparato(s)/cargador(es) conectado(s) sin uso (activación gradual μ = 0.50). | Fuente: Somos más que ahorro (CFE, 2024) y ¡Y se hizo la luz! (CFE, 2023), Somos más que ahorro, 'Conservación/Ahorro... en aparatos electrónicos', p. impresa 58 (PDF p. 60) y 'Cargador de celular', p. impresa 67 (PDF p. 69); ¡Y se hizo la luz!, Cap. 18, pp. impresas 110–111 (PDF p. 61)).\nConfirmaciones pendientes por datos desconocidos:\n  - [CFE-AC-01] Confirmar si el aire acondicionado está encendido y, en caso afirmativo, reportar la temperatura configurada en °C.\n  - [CFE-AC-02] Confirmar si el aire acondicionado está encendido, si la habitación está ocupada y si puertas y ventanas están cerradas.\n  - [CFE-AC-03] Confirmar si el aire acondicionado está encendido y cuántos días han pasado desde la última limpieza del filtro.\n  - [CFE-ILU-01] Confirmar si hay luces encendidas, si el espacio está ocupado y si existe suficiente luz natural.\n  - [CFE-REF-01] Confirmar la distancia del refrigerador a la pared (cm) y si se guardan alimentos calientes para evaluar el hábito del refrigerador.\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    },
+    {
+      "caso_id": "BORDE-REF0",
+      "titulo": "Borde · Referencia igual a cero",
+      "modo": "controlado",
+      "p10": 50.0,
+      "p50": 80.0,
+      "p90": 110.0,
+      "referencia": 0.0,
+      "mensaje_error_prioridad": "La referencia habitual vale cero o es negativa; la prioridad de verificación queda sin calcular para evitar división entre cero.",
+      "lectura_real": null,
+      "ultima_lectura": null,
+      "error_absoluto_chronos": null,
+      "error_absoluto_ultima_lectura": null,
+      "recomendaciones": {
+        "aplicables": [
+          {
+            "id": "CFE-AC-01",
+            "equipo_habito": "Aire acondicionado (ajuste de temperatura)",
+            "grado_activacion": 0.75,
+            "detalle": "Aire acondicionado encendido a 21.0 °C (por debajo de 24 °C; activación gradual μ = 0.75).",
+            "accion": "Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor.",
+            "fuente": "Somos más que ahorro. Guía de consumo responsable (CFE, 2024) — Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)"
+          }
+        ],
+        "pendientes_confirmacion": [
+          {
+            "id": "CFE-AC-02",
+            "equipo_habito": "Aire acondicionado (ocupación y aislamiento de la habitación)",
+            "datos_faltantes": [
+              "ac_habitacion_ocupada",
+              "ac_habitacion_cerrada"
+            ],
+            "accion_confirmacion": "Confirmar si hay personas en la habitación y si puertas y ventanas están cerradas mientras el aire acondicionado está encendido."
+          },
+          {
+            "id": "CFE-AC-03",
+            "equipo_habito": "Aire acondicionado (limpieza periódica del filtro)",
+            "datos_faltantes": [
+              "ac_dias_sin_limpiar_filtro"
+            ],
+            "accion_confirmacion": "Confirmar cuántos días han transcurrido desde la última limpieza del filtro (la CFE recomienda limpiarlo cada 15 días)."
+          },
+          {
+            "id": "CFE-ILU-01",
+            "equipo_habito": "Iluminación interior (espacios vacíos y luz natural)",
+            "datos_faltantes": [
+              "luces_encendidas"
+            ],
+            "accion_confirmacion": "Confirmar si hay luces encendidas, si el espacio está ocupado y si existe suficiente luz natural."
+          },
+          {
+            "id": "CFE-REF-01",
+            "equipo_habito": "Refrigerador (ventilación trasera y temperatura de alimentos)",
+            "datos_faltantes": [
+              "refri_distancia_pared_cm",
+              "refri_comida_caliente"
+            ],
+            "accion_confirmacion": "Confirmar la distancia del refrigerador a la pared (cm) y si se guardan alimentos calientes para evaluar el hábito del refrigerador."
+          },
+          {
+            "id": "CFE-ELE-01",
+            "equipo_habito": "Aparatos electrónicos y cargadores sin uso (consumo fantasma)",
+            "datos_faltantes": [
+              "electronicos_standby_cantidad"
+            ],
+            "accion_confirmacion": "Confirmar cuántos cargadores, televisores, consolas, computadoras o reguladores permanecen conectados sin utilizarse."
+          }
+        ],
+        "no_aplicables": []
+      },
+      "resumen_texto": "=== Diagnóstico: Borde · Referencia igual a cero (BORDE-REF0) ===\nPronóstico agregado (próximos 10 min): central P50 = 80.00 Wh (banda predictiva P10–P90: 50.00 – 110.00 Wh).\nComparación con consumo habitual: referencia no disponible o igual a cero.\nPrioridad de verificación: SIN CALCULAR. La referencia habitual vale cero o es negativa; la prioridad de verificación queda sin calcular para evitar división entre cero.\nAcciones de ahorro sugeridas (respaldadas por la CFE):\n  - [CFE-AC-01 | μ=0.75] Ajustar el termostato del aire acondicionado al rango óptimo de 24 a 26 °C y evitar configurarlo por debajo de 20 °C para no sobrecargar el compresor. (Motivo: Aire acondicionado encendido a 21.0 °C (por debajo de 24 °C; activación gradual μ = 0.75). | Fuente: Somos más que ahorro. Guía de consumo responsable (CFE, 2024), Sección 'Consideraciones para aires acondicionados', p. impresa 60 (PDF p. 62)).\nConfirmaciones pendientes por datos desconocidos:\n  - [CFE-AC-02] Confirmar si hay personas en la habitación y si puertas y ventanas están cerradas mientras el aire acondicionado está encendido.\n  - [CFE-AC-03] Confirmar cuántos días han transcurrido desde la última limpieza del filtro (la CFE recomienda limpiarlo cada 15 días).\n  - [CFE-ILU-01] Confirmar si hay luces encendidas, si el espacio está ocupado y si existe suficiente luz natural.\n  - [CFE-REF-01] Confirmar la distancia del refrigerador a la pared (cm) y si se guardan alimentos calientes para evaluar el hábito del refrigerador.\n  - [CFE-ELE-01] Confirmar cuántos cargadores, televisores, consolas, computadoras o reguladores permanecen conectados sin utilizarse.\nNota metodológica: Importante: los hechos reportados sobre aparatos y hábitos se evalúan por separado para orientar acciones preventivas de ahorro. Debido a que el histórico 'Appliances' registra energía eléctrica agregada del hogar, se requieren mediciones individuales por equipo (submedición) para atribuir una parte específica del consumo agregado a un aparato particular."
+    }
+  ]
+}
