@@ -1,6 +1,6 @@
 # Diagnóstico del Consumo Eléctrico con Lógica Difusa
 
-**Tecnológico Nacional de México · Campus Culiacán — Inteligencia Artificial (Unidad 4)**
+# Inteligencia Artificial (Unidad 4)**
 
 Aplicación local que pronostica el consumo eléctrico agregado de electrodomésticos para los próximos 10 minutos mediante el modelo preentrenado **Chronos-Bolt Tiny**, determina una prioridad de verificación en escala `0–100` con un **sistema difuso Sugeno de orden cero**, y genera recomendaciones de ahorro respaldadas por publicaciones oficiales de la **Comisión Federal de Electricidad (CFE)**.
 
